@@ -1,0 +1,139 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.one {
+    background-color: rgb(54, 54, 211);
+    color: white;
+    height: 125px;
+    border: 2px solid black;
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+}
+
+.one li {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 8px;
+}
+
+.one h1 {
+    margin-top: 15px;
+    font-size: 40px;
+    word-spacing: 15px;
+    letter-spacing: 4px;
+}
+
+.two {
+    text-align: center;
+    border: 2px solid black;
+}
+
+.two li {
+    display: inline-block;
+    padding: 16px;
+    color: rgb(55, 55, 194);
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.three {
+    height: 300px;
+    border: 2px solid black;
+    margin-top: 50px;
+}
+
+.three p {
+    text-align: center;
+    font-size: 28px;
+    font-weight: 550;
+    margin-top: 40px;
+    text-decoration: underline;
+    color: rgb(55, 55, 194);
+}
+
+.thre-one {
+    height: 50%;
+    width: 45%;
+    margin-top: 25px;
+    box-shadow: 10px 10px 5px gray;
+    margin-left: 20px;
+    border: 1px solid black;
+    display: inline-block;
+}
+
+.thre-one span {
+    margin: 20px;
+    color: black;
+    font-size: 18px;
+}
+
+.thre-one ul {
+    color: white;
+    list-style-position: inside;
+    margin-left: 15px;
+    margin-top: 20px;
+    border-radius: 8px;
+    background-color: red;
+}
+
+.four h2 {
+    text-align: center;
+    margin-top: 50px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    color: rgb(55, 55, 194);
+    text-decoration: underline;
+}
+
+.five {
+    height: 270px;
+    width: 240px;
+    border: 2px solid black;
+    margin-top: 90px;
+    box-shadow: 10px 10px 4px gray;
+    margin-left: 30px;
+    border-radius: 12px;
+}
+
+.five img {
+    height: 150px;
+    margin: 6px;
+    border-radius: 8px;
+    border: 1px solid black;
+}
+
+h4,
+p {
+    text-align: center;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+h3 {
+    text-align: center;
+}
+
+.parent {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: start;
+    justify-content: center;
+    gap: 35px;
+}
+
+.five-one {
+    height: 270px;
+    width: 240px;
+    border: 2px solid black;
+    margin-top: 90px;
+    box-shadow: 10px 10px 4px gray;
+    margin-left: 30px;
+    border-radius: 12px;
+}
+
+.five-one img {
+    height: 150px;
+    width: 225px;
+    margin: 6px;
+    border-radius: 8px;
+    border: 1px solid black;
+}
